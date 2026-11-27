@@ -6,6 +6,6 @@
     "previewfile"      "E:\\OpenCode\\PSmods\\CheaperSuperTurbineUpgrade\\package\\preview.png"
     "visibility"       "2"
     "title"            "更好的超涡轮升级 (Cheaper SuperTurbine Upgrade)"
-    "description"      "【更好的超涡轮升级 · Cheaper SuperTurbine Upgrade】\n\n原版只能把「高级涡轮增压器」喂给「超科技涡轮增压器」。装上本 mod 后，「电子元件」与「金属锭」也能直接喂养升级。\n\n- 效果与喂高级涡轮完全一致：每次 +5 充能速率，电力消耗同步提高\n- 材料消耗复用游戏原版逻辑，「工匠」天赋 1/20 不消耗照常生效\n- 超科技涡轮的 tooltip 会多一行说明\n\n其它物品的原有用途（修笼子、水箱、RAS、模块、冰箱、打印机等）全部不受影响。\n\nEnglish:\nIn vanilla, only an Advanced Turbo Booster can feed a Hypertech Turbo Booster. This mod lets Electronic Components and Metal Ingots do the same.\n\n- Same effect as feeding an Advanced Turbo Booster: +5 charge rate per upgrade, with matching power draw\n- Material consumption uses the vanilla logic, so the Tinkerer perk still keeps the material 1 time in 20\n- The Hypertech Turbo Booster tooltip gains one extra hint line\n\nAll other vanilla uses of both materials are untouched."
+    "description"      "【更好的超涡轮升级】\n本mod支持将 [电子元件] 和 [金属锭] 喂给超科技涡轮增压器升级\n可有效解决后期搓雷霆种子大量需求高级涡轮升级而材料不够的问题\n可能破坏平衡，主要服务于游戏后期\n\n[Cheaper SuperTurbine Upgrade]\n\nThis mod allows you to upgrade the Super-Tech Turbocharger directly using [Electronic Components] and [Metal Ingots].\n\nIt effectively solves the severe material shortage for high-tier turbine upgrades when mass-producing Thunder Seeds in the mid-to-late game.\n\nPlease note that this mod may affect vanilla game balance to some extent and is primarily intended for late-game players."
     "changenote"       "First release"
 }
