@@ -7,6 +7,6 @@
 
 This mod allows you to upgrade the Super-Tech Turbocharger directly using [Electronic Components] and [Metal Ingots].
 
-It effectively solves the severe material shortage for high-tier turbine upgrades when mass-producing Thunder Seeds in the mid-to-late game.
+It effectively solves the severe material shortage for high-tier turbine upgrades when mass-producing  Seeds in the mid-to-late game.
 
 Please note that this mod may affect vanilla game balance to some extent and is primarily intended for late-game players.

@@ -1,11 +1,22 @@
 "workshopitem"
 {
-    "appid"            "4348910"
-    "publishedfileid"  "0"
-    "contentfolder"    "E:\\OpenCode\\PSmods\\CheaperSuperTurbineUpgrade\\package"
-    "previewfile"      "E:\\OpenCode\\PSmods\\CheaperSuperTurbineUpgrade\\package\\preview.png"
-    "visibility"       "2"
-    "title"            "更好的超涡轮升级 (Cheaper SuperTurbine Upgrade)"
-    "description"      "【更好的超涡轮升级】\n本mod支持将 [电子元件] 和 [金属锭] 喂给超科技涡轮增压器升级\n可有效解决后期搓雷霆种子大量需求高级涡轮升级而材料不够的问题\n可能破坏平衡，主要服务于游戏后期\n\n[Cheaper SuperTurbine Upgrade]\n\nThis mod allows you to upgrade the Super-Tech Turbocharger directly using [Electronic Components] and [Metal Ingots].\n\nIt effectively solves the severe material shortage for high-tier turbine upgrades when mass-producing Thunder Seeds in the mid-to-late game.\n\nPlease note that this mod may affect vanilla game balance to some extent and is primarily intended for late-game players."
-    "changenote"       "First release"
+	"appid"		"4348910"
+	"publishedfileid"		"3846619660"
+	"contentfolder"		"E:\\OpenCode\\PSmods\\CheaperSuperTurbineUpgrade\\package"
+	"previewfile"		"E:\\OpenCode\\PSmods\\CheaperSuperTurbineUpgrade\\package\\preview.png"
+	"visibility"		"2"
+	"title"		"更好的超涡轮升级 (Cheaper SuperTurbine Upgrade)"
+	"description"		"【更好的超涡轮升级】
+本mod支持将 [电子元件] 和 [金属锭] 喂给超科技涡轮增压器升级
+可有效解决后期搓雷霆种子大量需求高级涡轮升级而材料不够的问题
+可能破坏平衡，主要服务于游戏后期
+
+[Cheaper SuperTurbine Upgrade]
+
+This mod allows you to upgrade the Super-Tech Turbocharger directly using [Electronic Components] and [Metal Ingots].
+
+It effectively solves the severe material shortage for high-tier turbine upgrades when mass-producing Thunder Seeds in the mid-to-late game.
+
+Please note that this mod may affect vanilla game balance to some extent and is primarily intended for late-game players."
+	"changenote"		"First release"
 }
