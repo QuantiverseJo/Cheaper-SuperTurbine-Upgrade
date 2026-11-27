@@ -1,0 +1,60 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    更好的超涡轮升级（Cheaper SuperTurbine Upgrade）。
+    让电子元件与金属锭也能喂养超科技涡轮增压器，数值完全复用游戏 UpgradeHypertech。
+    两个区域：源码区（src / csproj / vdf / 脚本）+ 上传区（package\）。
+  -->
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>CheaperSuperTurbineUpgrade</AssemblyName>
+    <RootNamespace>CheaperSuperTurbineUpgrade</RootNamespace>
+    <ModName>CheaperSuperTurbineUpgrade</ModName>
+
+    <!-- 游戏安装目录，默认 E 盘 Steam 库；换机器时改这里或命令行 -p:GameDir=... -->
+    <GameDir Condition="'$(GameDir)' == ''">E:\steam\steamapps\common\Probably Stolen</GameDir>
+    <ManagedDir>$(GameDir)\Probably Stolen_Data\Managed</ManagedDir>
+
+    <!-- package\：创意工坊上传内容 + 本地安装内容，两者完全一致 -->
+    <PackageDir>$(MSBuildProjectDirectory)\package</PackageDir>
+    <InstallDir>$(GameDir)\Mods\$(ModName)</InstallDir>
+
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <DebugType>portable</DebugType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>$(ManagedDir)\Assembly-CSharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine">
+      <HintPath>$(ManagedDir)\UnityEngine.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(ManagedDir)\UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>$(ManagedDir)\0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <Target Name="PackAndInstall" AfterTargets="Build" Condition="'$(Configuration)' == 'Release'">
+    <!-- 1. DLL 写进上传区 -->
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(PackageDir)" SkipUnchangedFiles="true" />
+
+    <!-- 2. 上传区原样装进游戏 Mods（目录结构保留） -->
+    <ItemGroup>
+      <PackagePayload Include="$(PackageDir)\**\*.*" />
+    </ItemGroup>
+    <Copy SourceFiles="@(PackagePayload)" DestinationFiles="@(PackagePayload->'$(InstallDir)\%(RecursiveDir)%(Filename)%(Extension)')" SkipUnchangedFiles="true" />
+
+    <Message Text="[mod] 上传包就绪：$(PackageDir)" Importance="high" />
+    <Message Text="[mod] 已安装到：$(InstallDir)" Importance="high" />
+  </Target>
+
+</Project>

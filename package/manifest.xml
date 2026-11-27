@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Manifest>
+  <ID>cheaper_superturbine_upgrade</ID>
+  <Name>更好的超涡轮升级</Name>
+  <Author>Murasame</Author>
+  <ModVersion>1.0.0</ModVersion>
+  <Description>让超科技涡轮增压器也能被电子元件或金属锭喂养升级，数值与高级涡轮增压器完全一致。</Description>
+  <GameVersions>
+    <Version>1.0.0</Version>
+  </GameVersions>
+  <Prerequisites />
+  <Assemblies>
+    <Assembly>CheaperSuperTurbineUpgrade.dll</Assembly>
+  </Assemblies>
+  <Capabilities />
+</Manifest>
